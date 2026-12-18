@@ -4,7 +4,7 @@ Estudante de **Engenharia de Computação na UTFPR (Câmpus Apucarana)**, procur
 
 Gosto de construir sistemas completos, do banco de dados à interface, e de aplicar ciência de dados e IA em problemas reais. Meu TCC é o **ProjetAí**, uma plataforma web de Kanban escolar com tutoria por IA.
 
-🌐 **Portfólio:** [brunocorrea39.github.io](https://brunocorrea39.github.io) &nbsp;·&nbsp; 📧 **E-mail:** brunocbs.silva@gmail.com
+🌐 **Portfólio:** [brunocorrea39.github.io](https://brunocorrea39.github.io) &nbsp;·&nbsp; 📧 **E-mail:** brunocbs.silva@gmail.com &nbsp;·&nbsp; 💼 [**LinkedIn**](https://www.linkedin.com/in/brunocbsilva)
 
 ---
 
