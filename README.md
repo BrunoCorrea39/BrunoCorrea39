@@ -10,10 +10,10 @@ Gosto de construir sistemas completos, do banco de dados à interface, e de apli
 
 ### 🛠️ Tecnologias
 
-**Linguagens:** Python · Java · JavaScript · C/C++ · SQL · VHDL
-**Web e back-end:** React · FastAPI · PostgreSQL · SQLModel/SQLAlchemy · JWT · Docker · Java Swing
-**Dados e IA:** pandas · scikit-learn · XGBoost · LightGBM · NetworkX · YOLOv8 · OpenCV · APIs de LLM (Claude) · RAG
-**Outros:** Git/GitHub · JUnit 5 · ANTLR 4 · Arduino/FreeRTOS · Quartus (FPGA) · pfSense · Oracle APEX
+- **Linguagens:** Python · Java · JavaScript · C/C++ · SQL · VHDL
+- **Web e back-end:** React · FastAPI · PostgreSQL · SQLModel/SQLAlchemy · JWT · Docker · Java Swing
+- **Dados e IA:** pandas · scikit-learn · XGBoost · LightGBM · NetworkX · YOLOv8 · OpenCV · APIs de LLM (Claude) · RAG
+- **Outros:** Git/GitHub · JUnit 5 · ANTLR 4 · Arduino/FreeRTOS · Quartus (FPGA) · pfSense · Oracle APEX
 
 ---
 
