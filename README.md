@@ -1,6 +1,6 @@
 # Olá, eu sou o Bruno 👋
 
-Estudante de **Engenharia de Computação na UTFPR (Câmpus Apucarana)**, procurando **estágio em desenvolvimento de software** (remoto, ou presencial em Apucarana, Londrina, Maringá ou Curitiba).
+Estudante de **Engenharia de Computação na UTFPR (Câmpus Apucarana)**, procurando **estágio que desenvolva minhas habilidades em TI, Computação e Eletrônica**.
 
 Gosto de construir sistemas completos, do banco de dados à interface, e de aplicar ciência de dados e IA em problemas reais. Meu TCC é o **ProjetAí**, uma plataforma web de Kanban escolar com tutoria por IA.
 
@@ -48,7 +48,7 @@ Quase todos são trabalhos em dupla ou em grupo da UTFPR. Cada README diz quem p
 <details>
 <summary>🇬🇧 <b>English</b></summary>
 
-Hi, I'm Bruno, a **Computer Engineering student at UTFPR (Federal University of Technology, Paraná, Brazil)** looking for a **software development internship** (remote preferred).
+Hi, I'm Bruno, a **Computer Engineering student at UTFPR (Federal University of Technology, Paraná, Brazil)** looking for an **internship to grow my skills in IT, Computing and Electronics**.
 
 I like building complete systems, from the database to the UI, and applying data science and AI to real problems. My capstone project is **ProjetAí**, a school Kanban platform with an AI tutor that guides students instead of giving answers (React, FastAPI, PostgreSQL, Claude API).
 
