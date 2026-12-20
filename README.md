@@ -32,16 +32,22 @@ Gosto de construir sistemas completos, do banco de dados à interface, e de apli
 | [**Simulador de Provas**](https://github.com/LK-DTR/TrabFinal-EngSoftware) | Plataforma de simulados (trabalho em equipe); fiz o front-end em React | React, FastAPI |
 
 <details>
-<summary><b>Mais projetos (segurança, redes e hardware)</b></summary>
+<summary><b>Mais projetos (segurança, redes, hardware e técnico em eletrônica)</b></summary>
 
 - [**Transferência segura de arquivos**](https://github.com/BrunoCorrea39/secure-file-transfer-aes): Diffie-Hellman, AES-CBC e SHA-256 sobre sockets TCP (Python)
 - [**Laboratório de segurança de rede**](https://github.com/BrunoCorrea39/network-security-lab-pfsense): pfSense, DMZ, Nginx como WAF e Graylog
 - [**Projetos embarcados**](https://github.com/BrunoCorrea39/projetos-embarcados-arduino): jogo de desarmar bomba com FreeRTOS e I2C, rádio-relógio e painel automotivo (Arduino, C++)
 - [**Jogo de reflexo em FPGA**](https://github.com/BrunoCorrea39/jogo-reflexo-fpga-vhdl): máquina de estados e LFSR em VHDL na DE10-Lite
 
+**Do técnico em eletrônica (UTFPR, 2020–2021):**
+
+- [**Pote de ração inteligente**](https://github.com/BrunoCorrea39/alimentador-pet-arduino-rfid): tampa aberta por RFID, balança com células de carga e HX711, DHT11 e Bluetooth (Arduino)
+- [**Controlador de potência por ciclo integral**](https://github.com/BrunoCorrea39/controlador-potencia-ciclo-integral): SCR comandado por um LM555, simulado no Multisim
+- [**Eletrônica digital em VHDL**](https://github.com/BrunoCorrea39/eletronica-digital-vhdl): ULA de N bits, multiplexador e contadores com flip-flops no Quartus
+
 </details>
 
-Quase todos são trabalhos em dupla ou em grupo da UTFPR. Cada README diz quem participou e qual foi a minha parte.
+Quase todos são trabalhos em dupla ou em grupo da UTFPR. Cada README diz como o trabalho foi feito e qual foi a minha parte.
 
 ---
 
