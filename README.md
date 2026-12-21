@@ -2,7 +2,7 @@
 
 Estudante de **Engenharia de Computação na UTFPR (Câmpus Apucarana)**, procurando **estágio que desenvolva minhas habilidades em TI, Computação e Eletrônica**.
 
-Gosto de construir sistemas completos, do banco de dados à interface, e de aplicar ciência de dados e IA em problemas reais. Meu TCC é o **ProjetAí**, uma plataforma web de Kanban escolar com tutoria por IA.
+Gosto de construir sistemas completos, do banco de dados à interface, e de aplicar ciência de dados e IA em problemas reais. Um dos meus projetos é o **ProjetAí**, uma plataforma web de Kanban escolar com tutoria por IA.
 
 🌐 **Portfólio:** [brunocorrea39.github.io](https://brunocorrea39.github.io) &nbsp;·&nbsp; 📧 **E-mail:** brunocbs.silva@gmail.com &nbsp;·&nbsp; 💼 [**LinkedIn**](https://www.linkedin.com/in/brunocbsilva)
 
@@ -21,7 +21,7 @@ Gosto de construir sistemas completos, do banco de dados à interface, e de apli
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| [**ProjetAí**](https://github.com/BrunoCorrea39/ProjetAi) | Plataforma web de Kanban escolar com tutor de IA que orienta sem dar a resposta. Base do meu TCC. [Demo](https://projetai-utfpr.vercel.app/) | React, FastAPI, PostgreSQL, Docker, Claude API |
+| [**ProjetAí**](https://github.com/BrunoCorrea39/ProjetAi) | Plataforma web de Kanban escolar com tutor de IA que orienta sem dar a resposta. [Demo](https://projetai-utfpr.vercel.app/) | React, FastAPI, PostgreSQL, Docker, Claude API |
 | [**Compilador GYH**](https://github.com/BrunoCorrea39/compilador-gyh) | Compilador completo de uma linguagem didática para C: análise léxica, sintática, semântica e geração de código | Java, ANTLR 4 |
 | [**Resiliência do PyPI**](https://github.com/PhilZeraNTC/projetoCienciaDasRedes) | Rede de dependências de 1.596 pacotes do PyPI: gargalos, ataques e cascatas de falha (coautor) | Python, NetworkX, OSV.dev |
 | [**CycleVision**](https://github.com/BrunoCorrea39/cyclevision-yolo) | Contagem de ciclos de um braço robótico industrial em vídeo, 21/21 ciclos corretos em CPU | Python, OpenCV, YOLOv8 |
@@ -47,7 +47,7 @@ Gosto de construir sistemas completos, do banco de dados à interface, e de apli
 
 </details>
 
-Quase todos são trabalhos em dupla ou em grupo da UTFPR. Cada README diz como o trabalho foi feito e qual foi a minha parte.
+Cada README detalha como o trabalho foi feito.
 
 ---
 
@@ -56,7 +56,7 @@ Quase todos são trabalhos em dupla ou em grupo da UTFPR. Cada README diz como o
 
 Hi, I'm Bruno, a **Computer Engineering student at UTFPR (Federal University of Technology, Paraná, Brazil)** looking for an **internship to grow my skills in IT, Computing and Electronics**.
 
-I like building complete systems, from the database to the UI, and applying data science and AI to real problems. My capstone project is **ProjetAí**, a school Kanban platform with an AI tutor that guides students instead of giving answers (React, FastAPI, PostgreSQL, Claude API).
+I like building complete systems, from the database to the UI, and applying data science and AI to real problems. One of my projects is **ProjetAí**, a school Kanban platform with an AI tutor that guides students instead of giving answers (React, FastAPI, PostgreSQL, Claude API).
 
 Highlights: a full compiler in Java/ANTLR, network-science analysis of the PyPI dependency graph, computer vision with YOLOv8, ML models with XGBoost and LightGBM, and a Java desktop app built with TDD. Most READMEs include an English summary.
 
